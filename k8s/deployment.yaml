@@ -1,22 +1,22 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: k.i.s.s.-api
+  name: kiss-api
   labels:
-    app: k.i.s.s.-api
+    app: kiss-api
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: k.i.s.s.-api
+      app: kiss-api
   template:
     metadata:
       labels:
-        app: k.i.s.s.-api
+        app: kiss-api
     spec:
       containers:
-        - name: k.i.s.s.-api
-          image: ghcr.io/eliseo-lopez-bravo/k.i.s.s.-api:latest
+        - name: kiss-api
+          image: ghcr.io/eliseo-lopez-bravo/kiss-api:latest
           ports:
             - containerPort: 8080
           readinessProbe:
