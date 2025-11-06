@@ -11,7 +11,8 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git 'https://github.com/eliseo-lopez-bravo/k.i.s.s..git'
+                git branch: 'main', url: 'https://github.com/eliseo-lopez-bravo/k.i.s.s..git'
+
             }
         }
 
