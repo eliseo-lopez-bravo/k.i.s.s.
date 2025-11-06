@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         REGISTRY = "ghcr.io"
-        IMAGE_NAME = "k.i.s.s.-api"
+        IMAGE_NAME = "kiss-api"
         GITHUB_USER = "eliseo-lopez-bravo"
         KUBECONFIG = credentials('k3s-kubeconfig')  // Jenkins credential (Secret file)
         GITHUB_TOKEN = credentials('github-token')  // Jenkins credential (Secret text)
